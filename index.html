@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D'Limbo Gym | Tu momento es ahora</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        :root { --limbo-yellow: #F9D423; --limbo-black: #000000; }
+        body { background-color: var(--limbo-black); color: white; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .yellow-text { color: var(--limbo-yellow); }
+        .bg-yellow-limbo { background-color: var(--limbo-yellow); }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80');
+            background-size: cover; background-position: center;
+        }
+        .float-wa {
+            position: fixed; bottom: 20px; right: 20px; background-color: #25d366; color: white;
+            border-radius: 50px; width: 60px; height: 60px; display: flex; align-items: center;
+            justify-content: center; font-size: 30px; z-index: 1000; transition: 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+        .float-wa:hover { transform: scale(1.1); background-color: #128c7e; }
+        .card-glow:hover { box-shadow: 0 0 20px rgba(249, 212, 35, 0.2); border-color: var(--limbo-yellow); }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/51958246848?text=Hola%20D'Limbo%20Gym!%20Quiero%20información%20sobre%20los%20planes." class="float-wa" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/10 py-4 px-6 flex justify-between items-center">
+        <div class="text-2xl font-black yellow-text tracking-tighter uppercase italic">D'Limbo Gym</div>
+        <div class="hidden md:flex gap-8 text-xs font-bold uppercase tracking-widest">
+            <a href="#inicio" class="hover:text-yellow-400 transition">Inicio</a>
+            <a href="#beneficios" class="hover:text-yellow-400 transition">Beneficios</a>
+            <a href="#planes" class="hover:text-yellow-400 transition">Membresías</a>
+            <a href="#ubicacion" class="hover:text-yellow-400 transition">Ubicación</a>
+        </div>
+        <a href="https://wa.me/51958246848" class="bg-yellow-limbo text-black px-6 py-2 rounded-full font-black text-xs uppercase hover:bg-white transition">Inscribirme</a>
+    </nav>
+
+    <header id="inicio" class="h-screen flex flex-col justify-center items-center text-center px-6 hero-gradient">
+        <span class="yellow-text font-bold tracking-[0.3em] uppercase mb-4 text-sm">El mejor gimnasio de Huánuco</span>
+        <h1 class="text-6xl md:text-9xl font-black uppercase mb-6 tracking-tighter leading-none italic">TU MOMENTO <br> ES <span class="yellow-text">AHORA</span></h1>
+        <p class="text-lg md:text-xl mb-10 max-w-2xl font-light opacity-80 leading-relaxed">Jr. General Prado n°868 - 3er Piso. <br> Rompe tus límites en el centro de entrenamiento más completo.</p>
+        <div class="flex flex-col md:flex-row gap-4">
+            <a href="#planes" class="bg-yellow-limbo text-black px-12 py-5 font-black uppercase tracking-widest hover:scale-105 transition-all">Ver Planes</a>
+            <a href="#ubicacion" class="border border-white/20 px-12 py-5 font-black uppercase tracking-widest hover:bg-white hover:text-black transition-all">Cómo llegar</a>
+        </div>
+    </header>
+
+    <section class="py-16 bg-zinc-900 border-y border-white/5">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-4xl font-black yellow-text">+50</p>
+                <p class="text-xs uppercase tracking-widest opacity-50">Máquinas Pro</p>
+            </div>
+            <div>
+                <p class="text-4xl font-black yellow-text">5:20</p>
+                <p class="text-xs uppercase tracking-widest opacity-50">Hora de Apertura</p>
+            </div>
+            <div>
+                <p class="text-4xl font-black yellow-text">300m²</p>
+                <p class="text-xs uppercase tracking-widest opacity-50">Espacio de Entrenamiento</p>
+            </div>
+            <div>
+                <p class="text-4xl font-black yellow-text">100%</p>
+                <p class="text-xs uppercase tracking-widest opacity-50">Motivación</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="py-24 bg-black px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-black uppercase italic mb-4">MÁS QUE UN <span class="yellow-text">GIMNASIO</span></h2>
+                <p class="opacity-50 uppercase tracking-widest text-sm">Servicios incluidos en tu membresía</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-8 bg-zinc-900 border border-white/5 card-glow transition-all">
+                    <i class="fas fa-apple-alt yellow-text text-4xl mb-6"></i>
+                    <h3 class="font-black text-xl mb-3 uppercase italic">Asesoría Nutricional</h3>
+                    <p class="text-sm opacity-60 leading-relaxed">Planes de alimentación personalizados para alcanzar tus metas rápido.</p>
+                </div>
+                <div class="p-8 bg-zinc-900 border border-white/5 card-glow transition-all">
+                    <i class="fas fa-dumbbell yellow-text text-4xl mb-6"></i>
+                    <h3 class="font-black text-xl mb-3 uppercase italic">Zona de Máquinas</h3>
+                    <p class="text-sm opacity-60 leading-relaxed">Acceso total a equipos de última generación para cardio y fuerza.</p>
+                </div>
+                <div class="p-8 bg-zinc-900 border border-white/5 card-glow transition-all">
+                    <i class="fas fa-user-check yellow-text text-4xl mb-6"></i>
+                    <h3 class="font-black text-xl mb-3 uppercase italic">Semi-Personalizado</h3>
+                    <p class="text-sm opacity-60 leading-relaxed">Entrenadores siempre listos para corregir tu técnica y guiarte.</p>
+                </div>
+                <div class="p-8 bg-zinc-900 border border-white/5 card-glow transition-all">
+                    <i class="fas fa-fire yellow-text text-4xl mb-6"></i>
+                    <h3 class="font-black text-xl mb-3 uppercase italic">Funcional</h3>
+                    <p class="text-sm opacity-60 leading-relaxed">Clases grupales dinámicas de alta intensidad para quemar grasa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="planes" class="py-24 bg-zinc-950 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black mb-4 italic uppercase">MEMBRESÍAS <span class="yellow-text">2026</span></h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-zinc-900 p-10 border border-white/10 hover:border-white/30 transition shadow-xl flex flex-col">
+                    <h3 class="text-2xl font-black mb-2 italic">INTERDIARIO</h3>
+                    <div class="mb-6">
+                        <span class="text-5xl font-black italic">S/ 39</span><span class="text-xl yellow-text font-bold">.90</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow text-sm opacity-80">
+                        <li><i class="fas fa-check yellow-text mr-3"></i> 3 veces por semana</li>
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Rutinas Guiadas</li>
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Asesoría Inicial</li>
+                    </ul>
+                    <a href="https://wa.me/51958246848?text=Hola!%20Info%20plan%20Interdiario" class="block text-center py-4 border border-white/20 font-black uppercase hover:bg-white hover:text-black transition">Solicitar</a>
+                </div>
+
+                <div class="bg-zinc-900 p-10 border-2 border-yellow-400 relative transform md:scale-110 shadow-2xl z-10 flex flex-col">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-limbo text-black text-xs font-black px-6 py-1 rounded-full uppercase italic tracking-widest">Recomendado</div>
+                    <h3 class="text-2xl font-black mb-2 italic yellow-text">MENSUAL REGULAR</h3>
+                    <div class="mb-6">
+                        <span class="text-5xl font-black italic">S/ 59</span><span class="text-xl yellow-text font-bold">.90</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow text-sm">
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Acceso Total ILIMITADO</li>
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Entrenamiento Funcional</li>
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Rutina Personalizada</li>
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Asesoría Nutricional</li>
+                    </ul>
+                    <a href="https://wa.me/51958246848?text=Hola!%20Quiero%20el%20Plan%20Mensual%20Regular" class="block text-center py-4 bg-yellow-limbo text-black font-black uppercase hover:bg-white transition">Inscribirme</a>
+                </div>
+
+                <div class="bg-zinc-900 p-10 border border-white/10 hover:border-white/30 transition shadow-xl flex flex-col">
+                    <h3 class="text-2xl font-black mb-2 italic">RENOVACIÓN</h3>
+                    <div class="mb-6">
+                        <span class="text-5xl font-black italic">S/ 49</span><span class="text-xl yellow-text font-bold">.90</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow text-sm opacity-80">
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Precio para Socios</li>
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Beneficios exclusivos</li>
+                        <li><i class="fas fa-check yellow-text mr-3"></i> Acceso Ilimitado</li>
+                    </ul>
+                    <a href="https://wa.me/51958246848?text=Hola!%20Quiero%20renovar%20mi%20membresía" class="block text-center py-4 border border-white/20 font-black uppercase hover:bg-white hover:text-black transition">Renovar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-black px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-black uppercase italic mb-12 text-center">Preguntas <span class="yellow-text">Frecuentes</span></h2>
+            <div class="space-y-4">
+                <details class="bg-zinc-900 p-6 border border-white/5 cursor-pointer group">
+                    <summary class="font-bold uppercase italic list-none flex justify-between items-center">
+                        ¿Hay cobro de matrícula?
+                        <i class="fas fa-plus text-xs yellow-text group-open:rotate-45 transition"></i>
+                    </summary>
+                    <p class="mt-4 text-sm opacity-60">¡Cero soles! En D'Limbo Gym solo pagas tu mensualidad y empiezas a entrenar.</p>
+                </details>
+                <details class="bg-zinc-900 p-6 border border-white/5 cursor-pointer group">
+                    <summary class="font-bold uppercase italic list-none flex justify-between items-center">
+                        ¿Qué debo llevar para mi primer día?
+                        <i class="fas fa-plus text-xs yellow-text group-open:rotate-45 transition"></i>
+                    </summary>
+                    <p class="mt-4 text-sm opacity-60">Ropa deportiva cómoda, una toalla personal, agua y muchas ganas de superarte.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="py-24 bg-zinc-950 border-t border-white/5">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="p-8 bg-zinc-900 border border-white/5 rounded-xl">
+                <h2 class="text-4xl font-black mb-8 uppercase italic leading-tight italic">VISÍTANOS <br> EN EL <span class="yellow-text">CENTRO</span></h2>
+                <div class="space-y-8">
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-map-marker-alt yellow-text text-3xl"></i>
+                        <div>
+                            <p class="font-bold text-xl uppercase italic">Jr. General Prado n°868</p>
+                            <p class="opacity-60 text-sm">3er Piso - Frente a la Cámara de Comercio.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-clock yellow-text text-3xl"></i>
+                        <div>
+                            <p class="font-bold text-xl uppercase italic italic">Horario Extendido</p>
+                            <p class="opacity-60 text-sm italic">Lun a Vie: 5:20 AM - 10:30 PM.</p>
+                            <p class="opacity-60 text-sm italic">Sábados: 7:00 AM - 10:30 PM.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://maps.app.goo.gl/ChIJlVAwpyXDp5ERmnBSdHr88DI" target="_blank" class="block w-full text-center mt-12 py-4 bg-yellow-limbo text-black font-black uppercase hover:bg-white transition-all shadow-lg">
+                    Ver en Google Maps
+                </a>
+            </div>
+            
+            <div class="h-[500px] rounded-xl overflow-hidden shadow-2xl border border-white/10">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.585721868461!2d-76.2415174!3d-9.9276229!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91a2c324a7305095%3A0x32f0fc7a7452709a!2sD&#39;LIMBO%20GYM!5e0!3m2!1ses!2spe!4v1713660000000!5m2!1ses!2spe" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 text-center border-t border-white/5 bg-black px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-3xl font-black yellow-text mb-8 italic italic uppercase tracking-tighter">D'Limbo Gym</div>
+            <div class="flex justify-center gap-10 mb-12 text-3xl">
+                <a href="https://www.facebook.com/profile.php?id=61551800092900" target="_blank" class="opacity-40 hover:opacity-100 hover:text-yellow-400 transition transform hover:-translate-y-2"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/dlimbo_gym/" target="_blank" class="opacity-40 hover:opacity-100 hover:text-yellow-400 transition transform hover:-translate-y-2"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@dlimbogym7" target="_blank" class="opacity-40 hover:opacity-100 hover:text-yellow-400 transition transform hover:-translate-y-2"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="text-xs opacity-20 uppercase tracking-[0.4em] mb-4 italic italic uppercase italic">#TuMomentoEsAhora</p>
+            <p class="text-[10px] opacity-30 uppercase tracking-widest italic uppercase italic italic">© 2026 D'Limbo Gym | Huánuco - Perú | Desarrollado por <span class="font-black yellow-text italic uppercase italic italic italic">Blas</span></p>
+        </div>
+    </footer>
+
+</body>
+</html>
